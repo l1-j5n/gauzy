@@ -12,6 +12,7 @@ import {
 } from './task-automations-ui.constants';
 import { TaskAutomationsAvailabilityService } from './services/task-automations-availability.service';
 import en from '../i18n/en.json';
+import zh from '../i18n/zh.json';
 
 /**
  * Settings → Automations (`/pages/settings/automations`), a child of the core settings shell (`settings-sections`),
@@ -79,7 +80,7 @@ const declarative = defineDeclarativePlugin('task-automations', {
 	routes: [TASK_AUTOMATIONS_SETTINGS_ROUTE],
 	permissionKeys: [PermissionsEnum.TASK_AUTOMATION_MANAGE],
 	translationNamespace: 'TASK_AUTOMATIONS',
-	translations: { en }
+	translations: { en, zh }
 });
 
 /**

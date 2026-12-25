@@ -11,6 +11,7 @@ import {
 } from './docs.constants';
 import { DocsUiModule } from './docs-ui.module';
 import en from '../i18n/en.json';
+import zh from '../i18n/zh.json';
 
 export {
 	DOCS_INBOUND_SETTINGS_LINK,
@@ -179,7 +180,7 @@ export const DocsUiPlugin: PluginUiDefinition = {
 
 	// ── i18n ─────────────────────────────────────────────────────
 	translationNamespace: 'DOCS',
-	translations: { en },
+	translations: { en, zh },
 
 	// ── Access Control ───────────────────────────────────────────
 	featureKey: FeatureEnum.FEATURE_DOCUMENTS,

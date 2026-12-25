@@ -1,0 +1,146 @@
+{
+	"TITLE": "Trello",
+	"UNAVAILABLE": "此服务器未加载 Trello 集成（TRELLO_ENABLED 已关闭）。",
+	"NOT_CONFIGURED": "此服务器未配置 Trello 应用（TRELLO_API_KEY 及返回页面）。在配置完成前，任何人都无法连接。",
+	"ERROR": "出了点问题。",
+	"RETRY": "重试",
+	"LOADING": "加载中…",
+	"COMMON": {
+		"SAVE": "保存",
+		"CANCEL": "取消",
+		"REMOVE": "移除",
+		"REFRESH": "刷新",
+		"BACK": "返回",
+		"YES": "是",
+		"NO": "否",
+		"NEVER": "从不"
+	},
+	"CONNECT": {
+		"TITLE": "连接您的 Trello 账户",
+		"TEXT": "您将在 Trello 中授权本平台，然后返回此处。之后即可将 Trello 看板映射到项目，把看板卡片导入为任务，并保持同步。",
+		"BUTTON": "连接 Trello",
+		"STARTING": "正在打开 Trello…",
+		"FINISHING": "正在完成与 Trello 的连接…"
+	},
+	"CONNECTED": {
+		"TITLE": "Trello 已连接",
+		"MEMBER": "成员",
+		"CONNECTED_ON": "连接于",
+		"OPEN_SETTINGS": "打开设置",
+		"ATTENTION": "此连接需要注意：{{ reason }}",
+		"REASONS": {
+			"token_refused": "Trello 拒绝了该令牌（可能已被撤销）。请重新连接。"
+		}
+	},
+	"SETTINGS": {
+		"TITLE": "Trello 设置",
+		"OVERVIEW": "连接",
+		"WEBHOOKS": "Webhook",
+		"WEBHOOKS_ON": "开：Trello 会实时发送变更。",
+		"WEBHOOKS_OFF": "关：此服务器没有可供 Trello 访问的公共地址，或缺少应用密钥（TRELLO_WEBHOOK_BASE_URL、TRELLO_API_SECRET）；请改用导入功能。",
+		"DISCONNECT": "断开连接",
+		"DISCONNECT_CONFIRM": "要将 Trello 与此组织断开连接吗？映射将被移除，但已导入的任务会保留。",
+		"DISCONNECTED": "Trello 已断开连接。"
+	},
+	"MAPPINGS": {
+		"TITLE": "看板与项目",
+		"INTRO": "每个 Trello 看板映射到一个项目。入站会将看板卡片作为任务导入；出站会将项目任务发送到 Trello（每个项目只能有一个出站映射）。已归档或已完成的卡片始终视为“已完成”状态；可为列表指定其卡片所获得的状态。",
+		"EMPTY": "尚未映射任何看板。",
+		"BOARD": "Trello 看板",
+		"PROJECT": "项目",
+		"DIRECTION": "方向",
+		"LIST_MAP": "各列表对应的任务状态",
+		"LIST_MAP_HINT": "看板每个列表中的卡片所获得的任务状态名称。留空表示：若列表名称本身是状态则使用该名称，否则为“未处理”。",
+		"LIST_BY_NAME": "按列表名称",
+		"LISTS_MAPPED": "已映射 {{ count }} 个列表",
+		"SYNC": "同步",
+		"ENABLED": "开",
+		"DISABLED": "关",
+		"WEBHOOK": "Webhook",
+		"WEBHOOK_ON": "已注册",
+		"WEBHOOK_REGISTER": "注册",
+		"WEBHOOK_REQUESTED": "正在注册 Webhook；列表稍后将刷新。",
+		"ADD": "映射看板",
+		"ADDING": "保存中…",
+		"REMOVE_CONFIRM": "要移除此映射吗？已导入的任务会保留。",
+		"IMPORT": "导入变更",
+		"IMPORT_FULL": "导入全部内容",
+		"IMPORT_STARTED": "导入已开始；请查看下方的运行记录。",
+		"LAST_IMPORT": "上次导入",
+		"LAST_ERROR": "上次错误",
+		"DIRECTIONS": {
+			"inbound": "入站（Trello → 任务）",
+			"outbound": "出站（任务 → Trello）",
+			"both": "双向"
+		},
+		"NO_BOARDS": "成员能看到的所有看板均已映射，或没有任何看板。",
+		"NO_LISTS": "此看板没有列表。"
+	},
+	"RUNS": {
+		"TITLE": "运行记录",
+		"EMPTY": "尚无运行记录。",
+		"KIND": "类型",
+		"FULL": "（全量）",
+		"STATUS": "状态",
+		"STARTED": "开始时间",
+		"FINISHED": "结束时间",
+		"COUNTS": "已创建 / 已更新 / 已跳过 / 失败",
+		"CONFLICTS": "冲突",
+		"SHOW_CONFLICTS": "列出本次运行发现的冲突",
+		"ERROR": "错误",
+		"KINDS": {
+			"import": "导入",
+			"webhook": "Webhook"
+		},
+		"STATUSES": {
+			"running": "运行中",
+			"done": "完成",
+			"failed": "失败"
+		}
+	},
+	"CONFLICTS": {
+		"TITLE": "同步冲突",
+		"INTRO": "自双方上次一致以来，某字段在 Trello 和平台上都被修改过。Trello 的值已应用到任务，而任务的值保留在此处：可以保留 Trello 的值，或恢复任务的值（若某映射会将变更发送出去，该值也会被一并发送到卡片）。",
+		"STATUSES": {
+			"open": "未处理",
+			"resolved": "已解决"
+		},
+		"RUN_FILTER": "由单次运行发现。",
+		"SHOW_ALL": "显示所有运行",
+		"EMPTY": "没有未处理的冲突。",
+		"EMPTY_RESOLVED": "没有已解决的冲突。",
+		"TASK": "任务",
+		"OPEN_TASK": "打开任务",
+		"ITEM": "Trello 卡片 {{ id }}",
+		"FIELD": "字段",
+		"PLATFORM_VALUE": "任务的值",
+		"EXTERNAL_VALUE": "Trello 的值（已应用）",
+		"EMPTY_VALUE": "空",
+		"SHOW_FULL": "显示全部",
+		"SHOW_LESS": "收起",
+		"FOUND": "发现时间",
+		"RESOLVE": "解决",
+		"RESOLUTION": "解决方式",
+		"SHOW_MORE": "显示更早的冲突",
+		"KEEP_EXTERNAL": "保留 Trello 的值",
+		"KEEP_PLATFORM": "恢复任务的值",
+		"KEPT_EXTERNAL": "已解决：任务保留其当前值。",
+		"KEPT_PLATFORM": "任务的值已写回。",
+		"FIELDS": {
+			"title": "标题",
+			"description": "描述",
+			"status": "状态",
+			"priority": "优先级",
+			"dueDate": "截止日期"
+		},
+		"RESOLUTIONS": {
+			"kept_external": "保留了 Trello 的值",
+			"kept_platform": "恢复了任务的值",
+			"superseded": "已被后续冲突取代"
+		},
+		"ERRORS": {
+			"STALE": "自发现该冲突以来任务已变更，因此其值未被写回。请保留 Trello 的值，或编辑该任务。",
+			"NOT_FOUND": "该冲突已被解决；列表已重新读取。"
+		}
+	}
+}

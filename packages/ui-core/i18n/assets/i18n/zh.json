@@ -1645,7 +1645,7 @@
 		},
 		"MAKE_COM_PAGE": {
 			"SCENARIOS": "场景",
-			"WEBHOOKS": "Webhooks",
+			"WEBHOOKS": "Webhook 回调",
 			"WEBHOOKS_REFRESH": "刷新 Webhooks",
 			"WEBHOOK_ENABLE": "启用 Webhook",
 			"WEBHOOK_DISABLE": "禁用 Webhook",
@@ -1737,7 +1737,7 @@
 			"SETTINGS": {
 				"TITLE": "Make.com设置",
 				"ENABLE_INTEGRATION": "启用Make.com集成",
-				"WEBHOOK_URL": "Webhook URL",
+				"WEBHOOK_URL": "Webhook 地址",
 				"WEBHOOK_URL_PLACEHOLDER": "输入webhook URL",
 				"WEBHOOK_URL_INVALID": "请输入有效的webhook URL",
 				"SAVE": "保存设置"
@@ -1779,8 +1779,8 @@
 			"TAB": {
 				"TRIGGERS": "触发器",
 				"ACTIONS": "动作",
-				"WEBHOOKS": "Webhooks",
-				"ZAPS": "Zaps",
+				"WEBHOOKS": "Webhook 回调",
+				"ZAPS": "Zap 自动化",
 				"ZAP_TEMPLATES": "Zap 模板",
 				"SETTINGS": "设置"
 			},
@@ -1801,7 +1801,7 @@
 			"SETTINGS": {
 				"TITLE": "Zapier设置",
 				"ENABLE_INTEGRATION": "启用Zapier集成",
-				"WEBHOOK_URL": "Webhook URL",
+				"WEBHOOK_URL": "Webhook 地址",
 				"WEBHOOK_URL_PLACEHOLDER": "输入webhook URL",
 				"WEBHOOK_URL_INVALID": "请输入有效的webhook URL",
 				"WEBHOOK_INFO": "Webhook是Zapier中的事件，可用于触发Gauzy中的动作。",
@@ -1816,11 +1816,11 @@
 				"NO_TRIGGERS": "没有可用的触发器"
 			},
 			"WEBHOOKS": {
-				"TITLE": "Webhooks",
+				"TITLE": "Webhook 回调",
 				"NO_WEBHOOKS": "未配置Webhooks"
 			},
 			"ZAPS": {
-				"TITLE": "Zaps",
+				"TITLE": "Zap 自动化",
 				"NO_ZAPS": "没有可用的Zaps",
 				"CREATE": "创建Zap",
 				"SUBMIT": "创建",
@@ -2143,7 +2143,7 @@
 			"SETUP_GUIDE": "打开设置指南",
 			"CHAT_PLATFORM": "聊天平台",
 			"CHAT_WORKSPACE": "工作区 / 服务器 ID",
-			"GAUZY_API_URL": "Gauzy API URL",
+			"GAUZY_API_URL": "Gauzy API 地址",
 			"INTEGRATION_ID": "集成 ID",
 			"TENANT_ID": "Gauzy 租户 ID",
 			"ORGANIZATION_ID": "Gauzy 组织 ID",
@@ -2158,7 +2158,7 @@
 			"WEB_URL_PLACEHOLDER": "https://plane.example.com",
 			"ADMIN_URL": "Plane 管理员 URL",
 			"ADMIN_URL_PLACEHOLDER": "https://plane-admin.example.com",
-			"SPACE_URL": "Plane Space URL",
+			"SPACE_URL": "Plane 空间地址",
 			"SPACE_URL_PLACEHOLDER": "https://plane-space.example.com",
 			"SETUP_INFO": "输入您的 Plane 实例托管的 URL。Web URL 为必填项。管理员和 Space URL 为可选项。",
 			"MODE_LABEL": "设置类型",
@@ -6978,7 +6978,14 @@
 			"KPI_TEMPLATE_DELETED": "KPI模板'{{ name }}'已删除",
 			"GOAL_SETTING_ARCHIVED": "'{{ name }}'已归档",
 			"GOAL_SETTING_RESTORED": "'{{ name }}'已恢复",
-			"GOAL_SETTING_IN_USE": "以下目标的关键结果正在使用'{{ name }}':{{ users }}。请先更改这些关键结果。"
+			"GOAL_SETTING_IN_USE": "以下目标的关键结果正在使用'{{ name }}':{{ users }}。请先更改这些关键结果。",
+			"EMPLOYEE_JOB_LOCAL_ACTIVE": "已在本机启用求职搜索。未启动远程处理。",
+			"EMPLOYEE_JOB_LOCAL_INACTIVE": "已在本机禁用求职搜索。远程处理未改变；停止它需单独审批。",
+			"EMPLOYEE_JOB_REMOTE_UNCONFIRMED": "求职搜索设置已本地保存，远程处理状态未确认。",
+			"EMPLOYEE_JOB_UPDATE_UNCONFIRMED": "无法确认求职搜索设置，请刷新以查看当前值。",
+			"JOB_MATCHING_SAVED_LOCALLY": "已本地保存。无法确认与 Gauzy AI 的同步。",
+			"JOB_MATCHING_DELETED_LOCALLY": "已本地删除。无法确认已从 Gauzy AI 中移除。",
+			"JOB_MATCHING_RELOAD_REQUIRED": "无法重新加载已保存的条件，请刷新后再修改。"
 		}
 	},
 	"ACCEPT_INVITE": {
@@ -7271,7 +7278,20 @@
 			"JWT_SECRET": "JWT 密钥",
 			"JWT_SECRET_PLACEHOLDER": "请输入 JWT 的密钥",
 			"JWT_REFRESH_TOKEN_SECRET": "JWT 刷新令牌密钥",
-			"JWT_REFRESH_TOKEN_SECRET_PLACEHOLDER": "请输入 JWT 刷新令牌的密钥"
+			"JWT_REFRESH_TOKEN_SECRET_PLACEHOLDER": "请输入 JWT 刷新令牌的密钥",
+			"CONNECT_CARD": {
+				"TITLE": "连接到 Ever 平台",
+				"OPTIONAL": "可选",
+				"LEAD": "你现在或以后都可以连接本安装，不连接也不影响使用。",
+				"BENEFIT_ORGANIZATIONS": "与其他组织协作",
+				"BENEFIT_PROFILE": "公开个人资料与用户名",
+				"BENEFIT_CREDITS": "免费额度",
+				"BENEFIT_EVER_ID": "使用 Ever ID 登录",
+				"BENEFIT_LICENCES": "许可证与成员集中管理",
+				"CONNECT": "设置完成后连接",
+				"NOT_NOW": "暂不",
+				"LATER": "设置完成后，在「集成 > Ever 平台」中连接。"
+			}
 		},
 		"SETTINGS": {
 			"INSTALL_FROM_COMPUTER": "从您的电脑安装",
@@ -7418,7 +7438,7 @@
 			"ADD_PLUGIN_INSTALLATION_DESCRIPTION": "从本地文件或CDN安装插件。 本地适用于自定义/私有插件，CDN适用于公共插件。 根据您的需求选择。",
 			"ADD_PLUGIN_CDN_DESCRIPTION": "CDN安装可以轻松访问公开可用的插件。",
 			"ADD_PLUGIN_NPM_DESCRIPTION": "NPM安装允许访问公开和私有的插件。",
-			"CDN_URL": "CDN URL",
+			"CDN_URL": "CDN 地址",
 			"PACKAGE_NAME": "NPM包名称",
 			"PACKAGE_VERSION": "NPM包版本",
 			"PACKAGE_NAME_REQUIRED": "软件包名称为必填项",
@@ -8217,7 +8237,7 @@
 				"REGION": "区域",
 				"BUCKET": "存储桶",
 				"SERVICE_URL": "服务 URL",
-				"CDN_URL": "CDN URL",
+				"CDN_URL": "CDN 地址",
 				"FORCE_PATH_STYLE": "强制使用路径样式 URL"
 			},
 			"PLACEHOLDERS": {
@@ -8226,7 +8246,7 @@
 				"REGION": "区域",
 				"BUCKET": "存储桶",
 				"SERVICE_URL": "服务 URL",
-				"CDN_URL": "CDN URL"
+				"CDN_URL": "CDN 地址"
 			}
 		}
 	},
@@ -8688,7 +8708,14 @@
 			"SELECT_WORKSPACE_FOR": "选择工作区",
 			"OPEN": "打开"
 		},
-		"EDIT_EMAIL": "编辑电子邮件"
+		"EDIT_EMAIL": "编辑电子邮件",
+		"SWITCH": {
+			"WORKSPACE_SUCCESS": "工作区切换成功！",
+			"WORKSPACE_FAILED": "切换工作区失败",
+			"ORGANIZATION_FAILED": "切换组织失败",
+			"ORGANIZATION_FAILED_TRY_AGAIN": "切换组织失败，请重试。",
+			"ORGANIZATION_APPLY_FAILED": "应用组织数据失败"
+		}
 	},
 	"WORKSPACE_CREATE": {
 		"ACCOUNT_CREATION": {
@@ -8876,7 +8903,7 @@
 			"CDN": {
 				"TITLE": "CDN 配置",
 				"DESCRIPTION": "提供用于分发插件的 CDN 信息",
-				"URL": "CDN URL",
+				"URL": "CDN 地址",
 				"INTEGRITY": "完整性",
 				"CROSS_ORIGIN": "跨域",
 				"SECURITY": "安全设置",
@@ -9682,7 +9709,7 @@
 			"CANDIDATE": "候选人",
 			"CHAT_CONVERSATION": "会话",
 			"CHAT_MESSAGE": "消息",
-			"CHAT_WEBHOOK": "Webhook",
+			"CHAT_WEBHOOK": "Webhook 回调",
 			"COMMENT": "评论",
 			"CONTACT": "联系信息",
 			"CURRENCY": "货币",

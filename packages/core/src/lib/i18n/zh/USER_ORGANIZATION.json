@@ -1,0 +1,44 @@
+{
+	"CANNOT_DELETE_ALL_SUPER_ADMINS": "每个租户至少必须保留 {count} 位超级管理员",
+	"SOME_TEST_KEY": "用于翻译的测试值",
+	"INVOICES_PAGE": {
+		"ALREADY_PAID": "已支付",
+		"AMOUNT_DUE": "应付金额",
+		"CURRENCY": "货币",
+		"DATE": "日期",
+		"DISCOUNT_TYPE": "折扣类型",
+		"DUE_DATE": "到期日",
+		"ESTIMATE": "报价单",
+		"FROM": "来自",
+		"INVOICE": "发票",
+		"INVOICES_SELECT_DISCOUNT_VALUE": "折扣值",
+		"INVOICES_SELECT_TERMS": "条款",
+		"NO": "否",
+		"NUMBER": "编号",
+		"PAID": "已支付",
+		"TAX_TYPE": "税种",
+		"TAX_VALUE": "税额",
+		"TO": "至",
+		"YES": "是",
+		"INVOICE_ITEM": {
+			"DESCRIPTION": "描述",
+			"ITEM": "项目",
+			"PRICE": "单价",
+			"QUANTITY": "数量",
+			"TOTAL_VALUE": "总金额"
+		},
+		"PAYMENTS": {
+			"RECEIVER": "收款人",
+			"RECEIVED_FROM": "付款方",
+			"TOTAL_PAID": "已付总额",
+			"STATUS": "状态",
+			"NOTE": "备注",
+			"RECORDED_BY": "记录人",
+			"AMOUNT": "金额",
+			"PAYMENT_DATE": "付款日期",
+			"ON_TIME": "按时",
+			"OVERDUE": "逾期",
+			"PAYMENTS_FOR_INVOICE": "发票的付款记录"
+		}
+	}
+}

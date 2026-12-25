@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { PermissionsEnum } from '@gauzy/contracts';
 import { defineDeclarativePlugin, PluginRouteInput, PluginUiDefinition } from '@gauzy/plugin-ui';
 import en from '../i18n/en.json';
+import zh from '../i18n/zh.json';
 
 /** The path under Integrations: equals the catalogue card's `redirectUrl` (`trello`), which opens it. */
 export const TRELLO_PATH = 'trello';
@@ -40,5 +41,5 @@ export const IntegrationTrelloUiPlugin: PluginUiDefinition = defineDeclarativePl
 	routes: [TRELLO_ROUTE],
 	permissionKeys: [PermissionsEnum.INTEGRATION_VIEW],
 	translationNamespace: 'TRELLO',
-	translations: { en }
+	translations: { en, zh }
 });

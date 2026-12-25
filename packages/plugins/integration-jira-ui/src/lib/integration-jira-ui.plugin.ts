@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { PermissionsEnum } from '@gauzy/contracts';
 import { defineDeclarativePlugin, PluginRouteInput, PluginUiDefinition } from '@gauzy/plugin-ui';
 import en from '../i18n/en.json';
+import zh from '../i18n/zh.json';
 
 /** The path under Integrations: equals the catalogue card's `redirectUrl` (`jira`), which opens it. */
 export const JIRA_PATH = 'jira';
@@ -40,5 +41,5 @@ export const IntegrationJiraUiPlugin: PluginUiDefinition = defineDeclarativePlug
 	routes: [JIRA_ROUTE],
 	permissionKeys: [PermissionsEnum.INTEGRATION_VIEW],
 	translationNamespace: 'JIRA',
-	translations: { en }
+	translations: { en, zh }
 });

@@ -1,0 +1,376 @@
+{
+	"TITLE": "Ever Works",
+	"UNAVAILABLE": "此安装未开启 Ever Works 集成。其运营者可以通过 EVER_WORKS_ENABLED=true 开启；在此之前不会向 Ever Works 发送任何内容。",
+	"ERROR": "无法加载 Ever Works 集成。请重试。",
+	"READY": "此安装已开启 Ever Works 集成。",
+	"INTRO": "使用 Ever Works 集成密钥（以 ew_int_ 开头）将此组织连接到一个 Ever Works 组织。随后任务、团队、目标、使命、想法、代理、文档和收件箱将双向同步。",
+	"CONNECT_SOON": "从本页面进行连接将在集成的下一个版本中提供。",
+	"DEFAULT_API_URL": "Ever Works API",
+	"CREATE_KEY": "在 Ever Works 中创建集成密钥",
+	"VERSIONS": "插件 {{ plugin }}，Ever Works 集成契约 v{{ contract }}",
+	"RETRY": "重试",
+	"CHECKING": "正在检查此组织的连接…",
+	"CONNECTED": {
+		"TITLE": "此组织正在与 Ever Works 组织 {{ name }} 同步。",
+		"OPEN_SETTINGS": "打开同步设置",
+		"INACTIVE": "连接状态为 {{ status }}：在恢复或获取新密钥之前不会同步任何内容。请打开同步设置进行修复。"
+	},
+	"COMMON": {
+		"NEXT": "下一步",
+		"BACK": "返回",
+		"SAVE": "保存",
+		"SAVED": "已保存。",
+		"REFRESH": "刷新",
+		"LOADING": "加载中…",
+		"NONE": "无",
+		"YES": "是",
+		"NO": "否",
+		"CANCEL": "取消"
+	},
+	"STEPS": {
+		"KEY": "集成密钥",
+		"CONNECT": "连接",
+		"ORGANIZATION": "组织",
+		"REVIEW": "核对匹配",
+		"DIRECTIONS": "实体与方向",
+		"START": "预览并启动"
+	},
+	"KEY": {
+		"TITLE": "在 Ever Works 中创建集成密钥",
+		"STEP_1": "在 Ever Works 中，打开“设置 → API 密钥 → 新建密钥”，并选择类型“集成”（下方链接会以“Ever Gauzy”预设打开它）。",
+		"STEP_2": "为密钥命名，例如“Ever Gauzy — {{ organization }}”。",
+		"STEP_3": "将密钥固定到要同步的 Ever Works 组织。",
+		"STEP_4": "保留预设的权限范围。",
+		"STEP_5": "复制密钥：它仅显示一次，并以 ew_int_ 开头。",
+		"NO_APP_URL": "打开 Ever Works 并转到“设置 → API 密钥”。",
+		"HAVE_KEY": "我已有密钥"
+	},
+	"CONNECT": {
+		"API_URL": "Ever Works API URL",
+		"API_URL_HINT": "Ever Works API 的地址，以 /api 结尾（例如 https://<您的 Ever Works API 主机>/api）。自托管、预发布和开发地址也可用（HTTPS，无查询或片段）。",
+		"KEY": "集成密钥",
+		"KEY_HINT": "加密存储，且不再显示。",
+		"VALIDATE": "验证",
+		"CONNECT": "连接",
+		"TENANT": "Ever Works 租户",
+		"KEY_NAME": "密钥",
+		"ORGANIZATIONS": "已固定的组织",
+		"SCOPES": "权限范围",
+		"API_VERSION": "API 版本",
+		"MISSING_SCOPES": "该密钥缺少“Ever Gauzy”预设中的以下权限范围；它们所覆盖的内容不会同步：{{ scopes }}",
+		"MISSING_REQUIRED": "该密钥缺少连接运行所必需的权限范围：{{ scopes }}。请使用“Ever Gauzy”预设创建一个密钥。",
+		"INCOMPATIBLE": "此 Ever Works 使用的集成 API 为 v{{ version }}；此 Gauzy 使用的版本不同。无法建立连接。",
+		"EXISTING": "此租户已连接到 Ever Works 租户 {{ tenant }}（密钥 {{ key }}）。",
+		"STATUS_NOT_ACTIVE": "连接状态为 {{ status }}：请恢复它、使用新密钥或在下方断开连接，然后映射此组织。"
+	},
+	"ORGANIZATION": {
+		"TITLE": "将此组织映射到该密钥所固定的某个 Ever Works 组织。",
+		"SELECT": "Ever Works 组织",
+		"MAP": "映射此组织",
+		"NONE_PINNED": "该密钥未固定到任何 Ever Works 组织。"
+	},
+	"REVIEW": {
+		"INTRO": "只有共享的 Ever ID 才会自动配对人员：请确认建议、手动配对，或让某条记录保持未配对。",
+		"PEOPLE": "人员",
+		"AGENTS": "代理",
+		"TEAMS": "团队",
+		"PROJECTS": "项目",
+		"INITIATIVES": "倡议 ↔ 使命",
+		"INITIATIVES_INTRO": "Ever Works 使命与 Gauzy 战略倡议同步。由 Gauzy 倡议创建的 Ever Works 使命会以暂停状态启动（仅 Ever Works 启动其工作）；草稿倡议会在其激活后发送到 Ever Works；领导层倡议永不参与同步。",
+		"INITIATIVES_UNAVAILABLE": "此安装尚不支持将倡议与使命配对。",
+		"CREATE_MISSION_IN_EVER_WORKS": "在 Ever Works 中创建（暂停）",
+		"INITIATIVE_DRAFT": "草稿：激活后将发送到 Ever Works",
+		"MISSIONS_ONE_WAY": "仅当“使命 ↔ 倡议”为双向同步时（实体与方向），才会在 Ever Works 中创建倡议。",
+		"TEAMS_ONE_WAY": "仅当“团队”同步到 Ever Works 时（实体与方向），才会在 Ever Works 中创建 Gauzy 团队。",
+		"MAPPING_OFF_NO_CREATE": "请开启映射以在另一侧创建记录。",
+		"EVER_WORKS": "Ever Works",
+		"GAUZY": "Gauzy",
+		"STATE": "状态",
+		"LINKED": "已配对",
+		"SUGGESTED": "建议",
+		"UNMATCHED": "未配对",
+		"DEFERRED_INBOX": "等待配对的收件箱项目",
+		"DEFERRED_INBOX_HINT": "Ever Works 将这些收件箱项目定向到尚未与 Gauzy 人员配对的成员，因此它们未被送达。请配对上述成员，其项目便会出现在他们的 Gauzy 收件箱中。",
+		"DEFERRED_COUNT": "{{ count }} 个等待中",
+		"DEFERRED_KIND": {
+			"question": "一个问题",
+			"approval": "一个审批",
+			"escalation": "一个升级事项",
+			"notice": "一则通知"
+		},
+		"INBOX_TO_EVER_WORKS": {
+			"TITLE": "收件箱 → Ever Works",
+			"ALL": "所有类型",
+			"NONE": "无类型（不发送任何内容）",
+			"SOME": "{{ total }} 种类型中的 {{ on }} 种"
+		},
+		"UNLINK": "移除配对",
+		"NOT_PAIRED_OPTION": "— 未配对 —",
+		"ACCEPT_ALL": "接受所有建议",
+		"VERIFIED": "已验证",
+		"UNMATCHED_GAUZY": "未与任何内容配对的 Gauzy 记录",
+		"CREATE_IN_GAUZY": "在 Gauzy 中创建",
+		"CREATE_IN_EVER_WORKS": "在 Ever Works 中创建",
+		"AGENTS_INTRO": "同步启动时，Ever Works 代理会变为 Gauzy 中类型为“agent”的员工。它们由 Ever Works 管理：在 Gauzy 中所做的编辑不会被推送。",
+		"AGENTS_EMPTY": "尚未预置任何代理。",
+		"PROJECTS_UNAVAILABLE": "此安装尚不支持将项目与工作配对。",
+		"EMPTY": "没有可配对的内容。",
+		"DUPLICATE_CHOICE": "同一条 Gauzy 记录被选择用于两条 Ever Works 记录。请仅将其用于其中一条。",
+		"MATCHED_BY": {
+			"ever_id": "Ever ID",
+			"verified_email": "已验证的电子邮件",
+			"manual": "手动配对"
+		},
+		"INVITE": {
+			"TO_GAUZY": "邀请加入 Gauzy",
+			"TO_EVER_WORKS": "邀请加入 Ever Works",
+			"GAUZY_PENDING": "已邀请加入 Gauzy：邀请待处理",
+			"GAUZY_PEOPLE": "没有对应 Ever Works 成员的 Gauzy 人员",
+			"CONFIRM_GAUZY_TITLE": "要邀请此成员加入 Gauzy 吗？",
+			"CONFIRM_EVER_WORKS_TITLE": "要邀请此人加入 Ever Works 吗？",
+			"ORGANIZATION": "组织",
+			"ORGANIZATION_GAUZY": "此映射同步的 Gauzy 组织",
+			"ORGANIZATION_EVER_WORKS": "此映射同步的 Ever Works 组织",
+			"ROLE": "角色",
+			"ROLE_EMPLOYEE": "员工（接受该角色后会创建可配对的人员；待其加入后可在 Gauzy 中更改）",
+			"ROLE_MEMBER": "成员（由 Ever Works 所有者提升成员）",
+			"CONFIRM_GAUZY_HINT": "Gauzy 会发送其邀请邮件。不会进行任何配对：待其加入后，其已验证的电子邮件会在此处建议配对。",
+			"CONFIRM_EVER_WORKS_HINT": "Ever Works 会以您配对的 Ever Works 用户（或集成密钥所有者）的身份发送其邀请邮件。不会进行任何配对：待其加入后，在此处配对。",
+			"SEND": "发送邀请",
+			"RESULT": {
+				"invited": "邀请已发送",
+				"pending": "已有邀请待处理；未再次发送",
+				"already_member": "已是 Ever Works 组织的成员：请在上方进行配对",
+				"added": "已添加到 Ever Works 组织：请在上方进行配对"
+			}
+		}
+	},
+	"DIRECTIONS": {
+		"INTRO": "选择同步内容和同步方向。在 Ever Works 中为私有的记录永不参与同步。",
+		"DOMAIN": "记录",
+		"DIRECTION": "方向",
+		"SYNC_UNLINKED_PROJECT_TASKS": "同时同步未与工作配对的项目任务",
+		"BACKFILL_GAUZY_INBOX": "在下次初始同步或重新同步时，同时发送已配对人员的未处理 Gauzy 收件箱项目",
+		"BACKFILL_NEEDS_DIRECTION": "仅在收件箱进行 Gauzy → Ever Works 同步时生效（双向，或 Gauzy → Ever Works）。每个人各自选择的类型都会被遵循。",
+		"OFF_BY_SYNC_SETTING": "未同步：此记录类型的同步设置对该映射已关闭。",
+		"VALUES": {
+			"both": "双向",
+			"ew_to_gauzy": "Ever Works → Gauzy",
+			"gauzy_to_ew": "Gauzy → Ever Works",
+			"suggest": "仅建议匹配",
+			"link_only": "仅链接",
+			"off": "关闭"
+		}
+	},
+	"DOMAINS": {
+		"members": "人员",
+		"agents": "代理",
+		"teams": "团队",
+		"works": "工作 ↔ 项目",
+		"missions": "使命 ↔ 倡议",
+		"goals": "目标",
+		"ideas": "想法",
+		"tasks": "任务与评论",
+		"inbox": "收件箱",
+		"docs": "文档",
+		"agentEmail": "代理电子邮件（收件箱中的只读副本）"
+	},
+	"INBOX_KINDS": {
+		"notice": {
+			"LABEL": "通知",
+			"HINT": "供您阅读的信息，无需回复。",
+			"NO": "无通知"
+		},
+		"question": {
+			"LABEL": "问题",
+			"HINT": "等待您回答的问题。",
+			"NO": "无问题"
+		},
+		"approval": {
+			"LABEL": "审批",
+			"HINT": "需要您批准或拒绝的请求。",
+			"NO": "无审批"
+		},
+		"mention": {
+			"LABEL": "提及",
+			"HINT": "有人提及您的地方，例如在评论中。",
+			"NO": "无提及"
+		},
+		"assignment": {
+			"LABEL": "分配",
+			"HINT": "分配给您的任务，例如一项工作。",
+			"NO": "无分配"
+		},
+		"email": {
+			"LABEL": "电子邮件",
+			"HINT": "您邮箱中的电子邮件，包含发件人和主题。",
+			"NO": "无电子邮件"
+		},
+		"other": {
+			"LABEL": "其他项目",
+			"HINT": "任何其他进入您收件箱的内容。",
+			"NO": "无其他项目"
+		}
+	},
+	"INBOX_PREFERENCES": {
+		"MENU": "Ever Works 收件箱",
+		"TITLE": "发送到 Ever Works",
+		"INTRO": "您的 Gauzy 收件箱项目也会发送到您的 Ever Works 收件箱，涵盖您与 Ever Works 成员配对所在的每个组织。请选择要发送的项目类型；在您更改之前，每种类型都会发送。您在任意一侧所做的回复或归档都会显示在另一侧，且每个项目都会链接回 Gauzy。",
+		"UNAVAILABLE": "Ever Works 集成未开启。",
+		"DEFAULTS": "您尚未更改任何设置：每种类型都会发送。",
+		"NOTHING_SENT": "所有类型均已关闭：您的收件箱项目都不会发送到 Ever Works。",
+		"ORGANIZATIONS": "已连接到 Ever Works 的组织",
+		"NO_ORGANIZATIONS": "您的工作区尚无组织连接到 Ever Works，因此不会发送任何内容。",
+		"ORGANIZATION": "组织",
+		"STATE": "您的收件箱项目",
+		"SENDING": "已发送到 Ever Works",
+		"NOT_SENDING": "未发送",
+		"REASONS": {
+			"not_paired": "您尚未与此组织的任何 Ever Works 成员配对。管理员可在“集成 → Ever Works”中配对人员。",
+			"mapping_disabled": "此组织已关闭与 Ever Works 的同步。",
+			"direction": "此组织的收件箱不会从 Gauzy 同步到 Ever Works。",
+			"sync_setting_off": "此组织的 Ever Works 映射的收件箱同步设置已关闭。",
+			"connection_inactive": "与 Ever Works 的连接已暂停或需要新密钥。",
+			"missing_scope": "此组织的 Ever Works 密钥可能无权归入收件箱项目（inbox:write）。管理员可为该密钥授予此权限范围。"
+		}
+	},
+	"PHASES": {
+		"members": "人员",
+		"agents": "代理",
+		"teams": "团队",
+		"works": "工作 ↔ 项目",
+		"missions": "使命",
+		"goals": "目标",
+		"ideas": "想法",
+		"tasks": "任务",
+		"task_edges": "任务负责人、关注者和链接",
+		"comments": "评论",
+		"inbox": "收件箱",
+		"docs": "文档"
+	},
+	"PREVIEW": {
+		"INTRO": "试运行：展示首次同步会读取、配对和创建的内容。在您启动之前不会写入任何内容。",
+		"PHASE": "阶段",
+		"IN_EVER_WORKS": "在 Ever Works 中",
+		"IN_GAUZY": "在 Gauzy 中",
+		"CREATES_IN_GAUZY": "在 Gauzy 中创建",
+		"CREATES_IN_EVER_WORKS": "在 Ever Works 中创建",
+		"TO_PAIR": "仍待配对",
+		"LINKED_OF": "{{ total }} 个中的 {{ linked }} 个已配对",
+		"TRUNCATED": "多于所显示的数量",
+		"NOT_SUPPORTED": "未同步",
+		"START": "启动同步",
+		"STARTING": "正在启动…",
+		"WEBHOOK_NOT_REGISTERED": "Ever Works 无法注册其 Webhook（{{ reason }}）；变更流会维持同步进行。"
+	},
+	"SETTINGS": {
+		"NOT_FOUND": "此页面属于另一个组织的 Ever Works 映射，或属于一个已不存在的映射。请选择其组织，或连接此组织。",
+		"BACK_TO_CONNECT": "打开此组织的 Ever Works 页面",
+		"TABS": {
+			"OVERVIEW": "概览",
+			"MAPPING": "映射",
+			"DIRECTIONS": "实体与方向",
+			"ACTIVITY": "活动",
+			"ADVANCED": "高级"
+		},
+		"STATUS": "连接",
+		"CONNECTION_STATUS": {
+			"active": "活动",
+			"paused": "已暂停",
+			"needs_reauth": "需要新密钥",
+			"error": "错误",
+			"disconnected": "已断开连接"
+		},
+		"CONNECTION_STATE": {
+			"paused": "连接已暂停：在恢复之前，不会从 Ever Works 读取或向其发送任何内容。",
+			"needs_reauth": "Ever Works 不再接受该集成密钥（已撤销或已过期）。请在“高级”中输入新密钥。",
+			"error": "连接的最近一次健康检查失败；请查看下方错误。",
+			"disconnected": "连接已断开。"
+		},
+		"LAG": "落后于 Ever Works",
+		"BEHIND": "{{ count }} 个事件",
+		"INBOUND": "Ever Works → Gauzy",
+		"OUTBOUND": "Gauzy → Ever Works",
+		"QUEUE": "{{ pending }} 个待处理，{{ deferred }} 个已延迟，{{ failed }} 个重试中，{{ dead }} 个已停止",
+		"CONFLICTS": "冲突",
+		"LAST_FEED": "变更流读取",
+		"LAST_WEBHOOK": "上次 Webhook",
+		"LAST_ERROR": "上次同步错误",
+		"CONNECTION_ERROR": "连接错误",
+		"RECORDS": "记录",
+		"LINKED": "已配对",
+		"IN_CONFLICT": "有冲突",
+		"IN_ERROR": "有错误",
+		"NOT_SYNCED": "不再同步",
+		"RUN_INITIAL": "首次同步",
+		"RUN_RESYNC": "重新同步",
+		"RUN_STATUS": {
+			"running": "运行中",
+			"done": "完成",
+			"failed": "失败",
+			"cancelled": "已取消"
+		},
+		"PHASE_STATUS": {
+			"pending": "等待中",
+			"importing": "读取中",
+			"applying": "应用中",
+			"done": "完成",
+			"skipped": "已跳过",
+			"failed": "失败"
+		},
+		"PHASE_COUNTS": "已读取 {{ queued }} 个，已发送 {{ exported }} 个",
+		"REFRESH": "刷新",
+		"RESYNC": "重新同步",
+		"RESYNC_STARTED": "重新同步已启动。",
+		"SYNC_STARTED": "首次同步已启动。",
+		"CANCEL_RUN": "取消正在运行的同步",
+		"RUN_CANCELLED": "同步已取消；其已应用的内容会保留。",
+		"PAUSE": "暂停",
+		"PAUSED": "连接已暂停。",
+		"RESUME": "恢复",
+		"RESUMED": "连接已恢复活动。",
+		"FIRST_SYNC": "此组织尚未同步",
+		"CONFLICTS_OPEN": "未处理",
+		"CONFLICTS_RESOLVED": "已解决",
+		"ALL": "全部",
+		"NO_CONFLICTS": "没有冲突。",
+		"WHEN": "时间",
+		"RECORD": "记录",
+		"FIELD": "字段",
+		"KEEP": "保留",
+		"USE_OTHER": "使用另一方的值",
+		"KEPT": "保留合并后的值。",
+		"USED_OTHER": "另一方的值已写入并正在同步。",
+		"RESOLVED_AS": {
+			"keep": "已保留",
+			"use_other": "已使用另一方的值"
+		},
+		"LOG": "同步日志",
+		"LOG_STATUS": {
+			"ok": "OK",
+			"skipped": "已跳过",
+			"conflict": "冲突",
+			"error": "错误"
+		},
+		"LOG_DIRECTION": {
+			"inbound": "Ever Works → Gauzy",
+			"outbound": "Gauzy → Ever Works",
+			"system": "同步"
+		},
+		"MORE": "显示更多",
+		"ENABLED": "将此组织与 Ever Works 同步",
+		"ENABLED_ON": "此组织的同步已开启。",
+		"ENABLED_OFF": "此组织的同步已关闭；在重新开启之前不会读取或发送任何内容。",
+		"KEY_TITLE": "集成密钥",
+		"KEY_CURRENT": "当前密钥：{{ name }}（{{ prefix }}）。新密钥必须属于同一个 Ever Works 租户；旧密钥在 Ever Works 将其停用之前仍可继续使用。",
+		"ROTATE_KEY": "使用此密钥",
+		"KEY_ROTATED": "新密钥已在使用。",
+		"REGISTER_WEBHOOK": "重新注册 Webhook",
+		"WEBHOOK_REGISTERED": "Webhook 已注册。",
+		"DISCONNECT_TITLE": "断开连接",
+		"DISCONNECT_HINT": "断开连接会停止此租户所有组织的同步，并移除 Ever Works Webhook。已同步的数据在两侧都会保留，配对信息也会保留以备重新连接。",
+		"DISCONNECT": "从 Ever Works 断开连接",
+		"CONFIRM_DISCONNECT": "是，断开连接",
+		"DISCONNECT_WEBHOOK_KEPT": "已断开连接，但 Ever Works 无法删除 Webhook 订阅，因此它可能仍在发送事件（Gauzy 会拒绝它们）。请在 Ever Works 中撤销该集成密钥（设置 → API 密钥），这将禁用其 Webhook。重新连接到同一个 Ever Works 租户时会再次尝试删除它。"
+	}
+}

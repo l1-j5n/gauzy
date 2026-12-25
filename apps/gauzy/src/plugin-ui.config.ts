@@ -40,8 +40,8 @@ import { dayOfWeekAsString } from '@gauzy/ui-core/shared';
  */
 export const uiPluginConfig: PluginUiConfig = {
 	// ── Internationalization ───────────────────────────────
-	defaultLanguage: LanguagesEnum.ENGLISH,
-	defaultLocale: 'en-US',
+	defaultLanguage: LanguagesEnum.CHINESE,
+	defaultLocale: 'zh-CN',
 	fallbackLocale: LanguagesEnum.ENGLISH,
 
 	availableLanguages: [

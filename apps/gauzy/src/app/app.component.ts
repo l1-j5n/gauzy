@@ -115,8 +115,8 @@ export class AppComponent implements OnInit, AfterViewInit {
 			// Get preferredLanguage if it exists
 			const preferredLanguage = this._store?.user?.preferredLanguage ?? this._store.preferredLanguage ?? null;
 
-			// Use browser language as the primary language, if not found then use the system default language (e.g., "en")
-			const systemLanguage = systemLanguages.includes(browserLang) ? browserLang : LanguagesEnum.ENGLISH;
+			// Use browser language as the primary language, if not found then use the system default language (Simplified Chinese for this EPM build)
+			const systemLanguage = systemLanguages.includes(browserLang) ? browserLang : LanguagesEnum.CHINESE;
 
 			// Set the selected language
 			this._i18nService.setLanguage(preferredLanguage || systemLanguage);

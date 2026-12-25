@@ -5,6 +5,7 @@ import { PermissionsEnum } from '@gauzy/contracts';
 import { defineDeclarativePlugin, PluginRouteInput, PluginUiDefinition } from '@gauzy/plugin-ui';
 import { NavMenuBuilderService, PermissionsGuard } from '@gauzy/ui-core/core';
 import en from '../i18n/en.json';
+import zh from '../i18n/zh.json';
 import { EverWorksInboxAvailabilityService } from './services/ever-works-inbox-availability.service';
 
 /** Path of the page, relative to `/pages/integrations` (the `redirectUrl` of the catalog row). */
@@ -133,7 +134,7 @@ const declarative = defineDeclarativePlugin('integration-ever-works', {
 	// Integrations > Ever Works for admins, Settings → Ever Works inbox for anyone with the Inbox.
 	permissionKeys: [PermissionsEnum.INTEGRATION_VIEW, PermissionsEnum.INBOX_VIEW],
 	translationNamespace: 'EVER_WORKS',
-	translations: { en }
+	translations: { en, zh }
 });
 
 /**

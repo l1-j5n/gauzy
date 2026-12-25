@@ -1,0 +1,152 @@
+{
+	"AI_CHAT": {
+		"TITLE": "Ever SI",
+		"PLACEHOLDER": "输入消息…",
+		"SEND": "发送",
+		"STOP": "停止",
+		"THINKING": "思考中…",
+		"EMPTY_STATE": "开始与 Ever SI 对话。",
+		"ERROR": "出了点问题。请重试。",
+		"COLLAPSE": "关闭聊天",
+		"EXPAND": "打开 Ever SI",
+		"NEW_CHAT": "新对话",
+		"WELCOME_TITLE": "Ever SI",
+		"WELCOME_SUBTITLE": "向我询问有关你的工作区、任务或项目的任何问题。",
+		"POWERED_BY": "由 AI 提供支持"
+	},
+	"SETTINGS": {
+		"TITLE": "AI 提供商",
+		"MENU_ITEM": "AI 提供商",
+		"DESCRIPTION": "自带 API 密钥：为 Ever SI 所使用的已注册 AI 提供商配置按租户的凭据。",
+		"NO_PROVIDERS": "服务器上未注册任何 AI 提供商。",
+		"MODELS": "模型",
+		"PLATFORM_NOTICE": "你正在使用共享的免费套餐 —— 未配置你自己的 API 密钥。免费模型有速率限制，且该限制与所有使用者共享。连接你自己的账户或在下方输入 API 密钥，以获得不间断的访问和完整的模型列表。",
+		"BADGE": {
+			"TENANT_KEY": "租户密钥",
+			"TENANT_URL": "租户服务器",
+			"SERVER_ENV": "服务器环境",
+			"PLATFORM_FREE": "免费套餐",
+			"NOT_CONFIGURED": "未配置",
+			"CHAT": "聊天",
+			"SPEECH": "语音转文字",
+			"LOCAL": "本地"
+		},
+		"FORM": {
+			"API_KEY": "API 密钥",
+			"API_KEY_PLACEHOLDER": "输入 API 密钥",
+			"API_KEY_KEEP": "留空以保留当前密钥。",
+			"KEY_SECURITY": "你的密钥在存储时会被加密，保存后不再完整显示 —— 仅显示末尾几个字符。",
+			"API_KEY_REQUIRED": "API 密钥为必填项。",
+			"SHOW_KEY": "显示 API 密钥",
+			"HIDE_KEY": "隐藏 API 密钥",
+			"BASE_URL": "基础 URL（可选）",
+			"BASE_URL_PLACEHOLDER": "https://api.example.com",
+			"BASE_URL_INVALID": "基础 URL 必须为有效的 HTTP 或 HTTPS URL。",
+			"DEFAULT_MODEL": "默认模型",
+			"DEFAULT_MODEL_NONE": "提供商默认",
+			"DEFAULT_MODEL_CUSTOM": "自定义模型…",
+			"CUSTOM_MODEL_PLACEHOLDER": "输入模型 id（例如 claude-sonnet-5）",
+			"MODELS_NOT_FOUND": "没有匹配的模型 —— 请选择“自定义模型…”以输入 id。",
+			"MODELS_PLATFORM": "仅限于共享密钥上可用的免费模型。添加你自己的 API 密钥即可使用任意模型。",
+			"MODELS_PLATFORM_UNAVAILABLE": "无法加载共享免费套餐的模型列表，因此无法选择任何模型。添加你自己的 API 密钥即可使用此提供商。",
+			"MODELS_CUSTOM_ENDPOINT": "此提供商使用自定义基础 URL，因此不会获取其模型列表 —— 你的密钥属于该端点，而非供应商。请选择“自定义模型…”以输入模型 id。",
+			"MODELS_CURATED_NO_KEY": "显示已知模型。保存 API 密钥以加载此提供商提供的全部模型。",
+			"MODELS_CURATED_UNAVAILABLE": "显示已知模型 —— 目前无法加载提供商的完整列表。",
+			"MODELS_STALE": "显示最近一次已知列表 —— 无法刷新提供商的目录。",
+			"MODELS_NOT_CHAT_CAPABLE": "暂不支持通过此提供商进行聊天 —— 请选择其他提供商进行聊天。此处保存的密钥将在支持上线后生效。",
+			"ENABLED": "已启用",
+			"USE_AS_DEFAULT": "用作默认提供商",
+			"GET_KEY": "获取 API 密钥",
+			"API_KEY_LABEL_OPTIONAL": "API 密钥（可选）",
+			"API_KEY_OPTIONAL": "可选 —— 此服务器通常无需 API 密钥即可运行。除非你的服务器位于需要身份验证的代理之后，否则请留空。",
+			"BASE_URL_REQUIRED_LABEL": "基础 URL",
+			"BASE_URL_REQUIRED": "此提供商需要基础 URL —— 请输入你服务器的地址。",
+			"BASE_URL_GATEWAY_HINT": "与你 OpenAI 兼容的服务器或网关的地址，例如 http://localhost:11434/v1 (Ollama)、http://localhost:1234/v1 (LM Studio)、http://localhost:8000/v1 (vLLM)。",
+			"BASE_URL_LOCAL_HINT": "你本地服务器的地址。通常已预填默认值 —— 如果你的服务器监听其他地址，请修改。",
+			"SPEECH_MODEL": "语音模型（听写）",
+			"SPEECH_MODEL_NONE": "提供商默认",
+			"SPEECH_MODEL_CUSTOM": "自定义语音模型…",
+			"SPEECH_MODEL_HINT": "当此提供商在 Ever SI 中转写听写内容时所使用的语音转文字模型。",
+			"CUSTOM_SPEECH_MODEL_PLACEHOLDER": "输入语音模型 id（例如 whisper-1）",
+			"USE_AS_VOICE_DEFAULT": "用作默认语音提供商（听写）",
+			"USE_AS_VOICE_DEFAULT_HINT": "Ever SI 中的听写会优先尝试此提供商。若未设置默认项，则使用第一个可进行转写的已配置提供商。",
+			"VOICE_ONLY_NOTICE": "此提供商仅用于转写听写语音 —— 它没有聊天模型。请选择其他提供商进行聊天。"
+		},
+		"ACTIONS": {
+			"CANCEL": "取消",
+			"SAVE": "保存",
+			"DELETE": "删除",
+			"ADD_PROVIDER": "添加 AI 提供商",
+			"ADD_VOICE_PROVIDER": "添加 AI 语音提供商",
+			"BACK": "返回",
+			"CONFIGURE": "配置"
+		},
+		"VOICE": {
+			"TITLE": "语音（听写）",
+			"DESCRIPTION": "可在 Ever SI 中转写听写语音的提供商。将优先尝试默认项；其他项则作为备用。",
+			"MODEL": "语音模型",
+			"DEFAULT": "默认语音",
+			"FALLBACK": "备用",
+			"EMPTY": "尚无语音提供商 —— Ever SI 中的听写已关闭。",
+			"EMPTY_HINT": "添加一个支持语音转文字的提供商：OpenAI、Groq、Mistral、Deepgram、ElevenLabs —— 或无需 API 密钥的本地服务器（Speaches、LocalAI、whisper.cpp）。",
+			"ADD": "添加语音提供商"
+		},
+		"UNSAVED": {
+			"TITLE": "舍弃更改？",
+			"MESSAGE": "你对 {{provider}} 有未保存的更改。要不保存直接离开吗？"
+		},
+		"DELETE_CONFIRM": {
+			"TITLE": "删除凭据",
+			"MESSAGE": "要删除此租户的 {{provider}} API 凭据吗？Ever SI 可能会因该提供商而停止工作。"
+		},
+		"TOASTR": {
+			"SUCCESS_TITLE": "成功",
+			"ERROR_TITLE": "错误",
+			"SAVED": "{{provider}} 凭据已保存。",
+			"DELETED": "{{provider}} 凭据已删除。",
+			"ERROR": "出了点问题。请重试。",
+			"CONNECTED": "{{ provider }} 连接成功。",
+			"CONNECT_WORKSPACE_MISMATCH": "此连接流程是在另一个工作区中启动的。请切换回该工作区后重试。",
+			"CONNECT_SESSION_EXPIRED": "连接会话已过期，或是在另一个标签页中启动的。请再次点击“连接”。"
+		},
+		"LIST": {
+			"TITLE": "聊天提供商",
+			"EMPTY": "连接一个提供商以启用 Ever SI 及其他 AI 功能。",
+			"NAME": "提供商",
+			"SOURCE": "凭据",
+			"ENABLED": "已启用",
+			"DEFAULT": "默认",
+			"VIA_ENV": "通过服务器环境管理",
+			"UPDATED": "更新于 {{date}}",
+			"EMPTY_TITLE": "尚无 AI 提供商",
+			"EMPTY_PROVIDERS": "Gauzy AI · OpenRouter · Vercel AI Gateway · Anthropic · OpenAI · Gemini · Grok · Groq · Mistral · LocalAI · OpenAI 兼容 —— 语音：Deepgram · ElevenLabs · Speaches · whisper.cpp"
+		},
+		"CATALOG": {
+			"FILTER_ALL": "全部",
+			"TITLE": "添加 AI 提供商",
+			"DESCRIPTION": "选择一个提供商以使用你自己的 API 密钥进行连接或配置。",
+			"VOICE_TITLE": "添加 AI 语音提供商",
+			"VOICE_DESCRIPTION": "选择一个可在 Ever SI 中转写听写语音的提供商 —— 使用你自己 API 密钥的云服务，或运行在你自己硬件上的本地服务器（无需密钥）。",
+			"NO_VOICE_PROVIDERS": "此服务器上未注册任何支持语音的 AI 提供商。",
+			"SUPPORTS_CONNECT": "连接"
+		},
+		"CONNECT": {
+			"BUTTON": "连接 {{ provider }}",
+			"HINT": "打开提供商网站 —— 在那里完成授权后，你会带着已就绪的连接返回。无需复制/粘贴。",
+			"OR_MANUAL": "或手动输入 API 密钥"
+		},
+		"STATUS": {
+			"READY_TITLE": "Ever SI 已就绪",
+			"READY_HINT": "随时可通过侧边栏边缘的 Ever SI 按钮打开它。",
+			"OPEN_CHAT": "打开 Ever SI",
+			"NO_PERMISSION_TITLE": "Ever SI 已设置，但对你的角色隐藏",
+			"NO_PERMISSION_HINT": "你的角色无权访问 Ever SI —— 请联系管理员启用 AI_CHAT_ACCESS 权限。",
+			"GLOBALLY_DISABLED_TITLE": "Ever SI 已在此服务器上关闭",
+			"GLOBALLY_DISABLED_HINT": "Ever SI 已被服务器配置（GAUZY_AI_CHAT_ENABLED）禁用。请联系你的系统管理员启用它。",
+			"CREDENTIALS_UNUSABLE_TITLE": "已保存的凭据无法使用",
+			"CREDENTIALS_UNUSABLE_HINT": "凭据已保存，但服务器无法使用它。请确认该提供商已启用，然后重新输入 API 密钥。",
+			"UNREACHABLE_TITLE": "Ever SI 状态未知",
+			"UNREACHABLE_HINT": "无法加载 Ever SI 的配置。请刷新页面，或稍后重试。"
+		}
+	}
+}
